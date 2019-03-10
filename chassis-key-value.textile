@@ -1,0 +1,8 @@
+
+[local]TEST_AMF01# chassis key value Cisco.123
+Sunday March 10 20:49:57 KST 2019
+Save config before reload chassis, EVEN IF the same old key value is used.
+Old config scripts will become invalid after reload.
+[local]TEST_AMF01# save configuration /flash/test.cfg
+Sunday March 10 20:50:10 KST 2019
+[local]TEST_AMF01# 
