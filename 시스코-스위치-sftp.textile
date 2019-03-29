@@ -2,7 +2,7 @@
 파일 다운로드 : copy scp://root@172.21.45.181/root/CISCO/99_5G/IMG/qvpc-di-21.9.5.bin /
 
 
-sw1# copy scp://root:samsung@172.21.45.181/root/CISCO/99_5G/IMG/qvpc-di-21.9.5.bin /
+sw1# copy scp://root@172.21.45.181/root/CISCO/99_5G/IMG/qvpc-di-21.9.5.bin /
 Enter vrf (If no input, current vrf 'default' is considered): management
 root@172.21.45.181's password: 
 qvpc-di-21.9.5.bin                                                 100%  169MB  12.0MB/s   00:14    
