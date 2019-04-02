@@ -1,0 +1,34 @@
+[local]BUSN_AMF12# cli test-commands password boxer
+Wednesday April 03 00:14:21 KST 2019
+Warning: Test commands enables internal testing and debugging commands
+         USE OF THIS MODE MAY CAUSE SIGNIFICANT SERVICE INTERRUPTION
+[local]BUSN_AMF12# 
+[local]BUSN_AMF12# 
+[local]BUSN_AMF12# debug bang bash
+Wednesday April 03 00:14:29 KST 2019
+bash-2.05b# 
+bash-2.05b# 
+bash-2.05b# cd /flash/sftp
+bash-2.05b# ls -l
+total 782184
+-rw-rw-r--    1 root     root         23340 Mar  9 04:46 1_DG2_global.cfg
+-rw-rw-r--    1 root     root          3629 Mar  9 04:47 2_DG2_amf.cfg
+-rw-rw-r--    1 root     root         14500 Mar  9 04:47 3_DG2_sig.cfg
+-rw-rw-r--    1 root     root          1732 Mar  9 04:47 4_DG2_epc.cfg
+-rw-rw-r--    1 root     root          2623 Apr  2 00:27 AMF11_12_UPF.cfg
+-rw-rw-r--    1 root     root         38571 Apr  2 00:27 AMF12_FEMTO.cfg
+-rw-rw-r--    1 root     root     155934720 Mar 27 00:12 CSCvo88008.qvpc-di.bin
+-rw-rw-r--    1 root     root        219962 Mar  9 00:28 KT_DEGU_AMF02_20190308-21.9.5.cfg
+-rw-rw-r--    1 root     root        220004 Mar  9 00:27 KT_DEGU_AMF2_before.cfg
+-rw-rw-r--    1 root     root        220318 Mar  9 00:27 KT_DEGU_AMF2_current.cfg
+-rw-rw-r--    1 root     root         69904 Mar 24 03:42 bulkstat-2.cfg
+drwxrwxr-x    2 root     root          4096 Mar  9 03:34 failed_ssd
+-rw-rw-r--    1 root     root     155934720 Mar 27 00:21 product.71434.patch.bin
+-rw-rw-r--    1 root     root     166219776 Mar 23 00:31 production.71472.qvpc-di.bin
+-rw-rw-r--    1 root     root     166096896 Mar  7 23:49 qvpc-di-21.12.2.bin
+-rw-rw-r--    1 root     root     155930624 Apr  2 23:42 qvpc-di-21.13.7-P2.bin
+drwxrwxr-x    2 root     root          4096 Mar 27 01:22 yang
+bash-2.05b# md5sum qvpc-di-21.13.7-P2.bin
+b1fa84559326f6aca11f21ab2c3c9dc6  qvpc-di-21.13.7-P2.bin
+bash-2.05b# exit
+exit
