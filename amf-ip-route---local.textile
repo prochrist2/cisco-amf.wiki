@@ -1,0 +1,5 @@
+[local]TEST_AMF01# configure 
+[local]TEST_AMF01(config)# context local
+[local]TEST_AMF01(config-ctx)# ip route 0.0.0.0 0.0.0.0 128.1.3.253 LOCAL1
+[local]TEST_AMF01(config-ctx)# end
+[local]TEST_AMF01# 
