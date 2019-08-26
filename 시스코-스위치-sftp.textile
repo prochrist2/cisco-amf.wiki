@@ -28,3 +28,37 @@ sftp> exit
 Copy complete, now saving to disk (please wait)...
 Copy complete.
 sw1# 
+
+
+
+[local]TEST_AMF01# dir /sftp
+total 159372
+-rw-rw-r--    1 root     root     163192832 Aug 25 23:07 R21.13.7.P4.bin
+drwxrwxr-x    2 root     root          4096 Aug 25 22:47 yang
+159428  /sftp
+Filesystem           1K-blocks      Used Available Use% Mounted on
+/var/run/storage/boot1/part2
+                       4112620    336904   3775716   8% /mnt/user/.auto/onboard/flash
+
+
+
+
+[local]TEST_AMF01# show boot
+
+boot system priority 10 \
+    image /flash/staros.bin \
+    config /flash/system.cfg
+
+[local]TEST_AMF01# mkdir /flash/BIN
+[local]TEST_AMF01# mkdir /flash/CFG
+[local]TEST_AMF01# copy /sftp/R21.13.7.P4.bin /flash/BIN/R21.13.7.P4.bin
+********************************************************************************
+Transferred 163192832 bytes in 0.464 seconds (343465.5 KB/sec)
+[local]TEST_AMF01# dir /flash/BIN/
+total 159368
+-rw-rw-r--    1 root     root     163192832 Aug 25 23:11 R21.13.7.P4.bin
+159372  /flash/BIN
+Filesystem           1K-blocks      Used Available Use% Mounted on
+/var/run/storage/boot1/part2
+                       4112620    496280   3616340  12% /mnt/user/.auto/onboard/flash
+[local]TEST_AMF01#
