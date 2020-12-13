@@ -1,0 +1,40 @@
+drwxr-xr-x 2 ems dba  4096 Dec 14 03:06 20201214
+[root@BUSN_AMF12 Gathered]# su - ems
+BUSN_AMF12:/home/ems> cdlog
+BUSN_AMF12:/home/ems/EMS/log> ls -l
+total 50908
+drwxr-xr-x  2 ems dba     4096 Nov 30 05:10 20201129
+drwxr-xr-x  2 ems dba     4096 Dec  1 05:10 20201130
+drwxr-xr-x  2 ems dba     4096 Dec  2 05:10 20201201
+drwxr-xr-x  2 ems dba     4096 Dec  3 05:10 20201202
+drwxr-xr-x  2 ems dba     4096 Dec  4 05:10 20201203
+drwxr-xr-x  2 ems dba     4096 Dec  5 05:10 20201204
+drwxr-xr-x  2 ems dba     4096 Dec  6 05:10 20201205
+drwxr-xr-x  2 ems dba     4096 Dec  7 05:10 20201206
+drwxr-xr-x  2 ems dba     4096 Dec  8 05:10 20201207
+drwxr-xr-x  2 ems dba     4096 Dec  9 05:10 20201208
+drwxr-xr-x  2 ems dba     4096 Dec 10 05:10 20201209
+drwxr-xr-x  2 ems dba     4096 Dec 11 05:10 20201210
+drwxr-xr-x  2 ems dba     4096 Dec 12 05:10 20201211
+drwxr-xr-x  2 ems dba     4096 Dec 13 05:10 20201212
+drwxrwxr-x  2 ems dba     4096 Dec 14 04:05 EAP
+drwxr-xr-x 18 ems dba   380928 Dec 14 04:26 STS
+-rw-r--r--  1 ems dba  1193059 Dec 13 23:59 acp_20201213.log
+-rw-r--r--  1 ems dba   228672 Dec 14 04:26 acp_20201214.log
+-rw-r--r--  1 ems dba   847219 Dec 13 23:59 asp_20201213.log
+-rw-r--r--  1 ems dba 20971593 Dec 13 23:01 asp_20201213.log.0
+-rw-r--r--  1 ems dba  4075713 Dec 14 04:26 asp_20201214.log
+-rw-r--r--  1 ems dba   139252 Dec 13 23:50 atp_20201213.log
+-rw-r--r--  1 ems dba  7552133 Dec 14 04:10 atp_20201214.log
+-rw-r--r--  1 ems dba  2155968 Dec 13 23:59 emp_20201213.log
+-rw-r--r--  1 ems dba   478753 Dec 14 04:26 emp_20201214.log
+-rw-r--r--  1 ems dba      213 Dec 13 05:10 fdp_20201213.log
+-rw-r--r--  1 ems dba    15460 Dec 14 04:25 fdp_20201214.log
+-rw-r--r--  1 ems dba   161478 Dec 13 23:56 gip_20201213.log
+-rw-r--r--  1 ems dba  1113121 Dec 14 04:26 gip_20201214.log
+-rw-r--r--  1 ems dba 10331339 Dec 13 23:59 nip_20201213.log
+-rw-r--r--  1 ems dba  2295207 Dec 14 04:26 nip_20201214.log
+BUSN_AMF12:/home/ems/EMS/log> cat asp_20201214.log
+00:00:00.060 429> DEBUG : [TTELS] ICM_FROM_MN --> [0]
+00:00:00.061 429> DEBUG : [cliSysTime:9511]
+00:00:00.061 429> DEBUG : [TTELS] [sm_query_telnet_buf][len(20):][81856]
