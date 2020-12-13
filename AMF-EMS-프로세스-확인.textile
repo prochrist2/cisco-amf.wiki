@@ -1,0 +1,12 @@
+[root@BUSN_AMF12 ~]# su - ems
+BUSN_AMF12:/home/ems> showall
+UID        PID  PPID  C STIME TTY          TIME CMD
+ems      22174 22173  0 03:37 ?        00:00:00 /home/ems/EMS/bin/emp /home/ems/EMS/cfg/emp.conf
+ems      22260 22174  0 03:37 ?        00:00:00 /home/ems/EMS/bin/acp /home/ems/EMS/cfg/acp.conf
+ems      22220 22174  0 03:37 ?        00:00:00 /home/ems/EMS/bin/asp /home/ems/EMS/cfg/asp.conf
+ems      22228 22174  0 03:37 ?        00:00:00 /home/ems/EMS/bin/atp /home/ems/EMS/cfg/atp.conf
+ems      22242 22174  0 03:37 ?        00:00:00 /home/ems/EMS/bin/fdp /home/ems/EMS/cfg/fdp.conf
+ems      22249 22174  0 03:37 ?        00:00:00 /home/ems/EMS/bin/gip /home/ems/EMS/cfg/gip.conf
+ems      22251 22174  0 03:37 ?        00:00:00 /home/ems/EMS/bin/nip /home/ems/EMS/cfg/nip.conf
+ ============================================================= FOR CONFIGURATION 
+ ================================================================================
