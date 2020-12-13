@@ -1,5 +1,8 @@
-[root@BUSN_AMF12 ~]# su - ems
-BUSN_AMF12:/home/ems> showall
+[root@BUSN_AMF12 20201214]# su - ems
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> showall 
 UID        PID  PPID  C STIME TTY          TIME CMD
 ems      22174 22173  0 03:37 ?        00:00:00 /home/ems/EMS/bin/emp /home/ems/EMS/cfg/emp.conf
 ems      22260 22174  0 03:37 ?        00:00:00 /home/ems/EMS/bin/acp /home/ems/EMS/cfg/acp.conf
@@ -10,3 +13,35 @@ ems      22249 22174  0 03:37 ?        00:00:00 /home/ems/EMS/bin/gip /home/ems/
 ems      22251 22174  0 03:37 ?        00:00:00 /home/ems/EMS/bin/nip /home/ems/EMS/cfg/nip.conf
  ============================================================= FOR CONFIGURATION 
  ================================================================================
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> 
+BUSN_AMF12:/home/ems> showall
+UID        PID  PPID  C STIME TTY          TIME CMD
+ems       9516  9515  0 04:10 ?        00:00:00 /home/ems/EMS/bin/emp /home/ems/EMS/cfg/emp.conf
+ems       9584  9516  0 04:10 ?        00:00:00 /home/ems/EMS/bin/acp /home/ems/EMS/cfg/acp.conf
+ems       9592  9516  0 04:10 ?        00:00:00 /home/ems/EMS/bin/asp /home/ems/EMS/cfg/asp.conf
+ems       9598  9516  0 04:10 ?        00:00:00 /home/ems/EMS/bin/atp /home/ems/EMS/cfg/atp.conf
+ems       9566  9516  0 04:10 ?        00:00:00 /home/ems/EMS/bin/fdp /home/ems/EMS/cfg/fdp.conf
+ems       9573  9516  1 04:10 ?        00:00:00 /home/ems/EMS/bin/gip /home/ems/EMS/cfg/gip.conf
+ems       9577  9516  1 04:10 ?        00:00:00 /home/ems/EMS/bin/nip /home/ems/EMS/cfg/nip.conf
+ ============================================================= FOR CONFIGURATION 
+ ================================================================================
+BUSN_AMF12:/home/ems> pkill emp
+BUSN_AMF12:/home/ems> showall
+UID        PID  PPID  C STIME TTY          TIME CMD
+ems       9838  9837  1 04:10 ?        00:00:00 /home/ems/EMS/bin/emp /home/ems/EMS/cfg/emp.conf
+ems       9882  9838  0 04:10 ?        00:00:00 /home/ems/EMS/bin/acp /home/ems/EMS/cfg/acp.conf
+ems       9886  9838  0 04:10 ?        00:00:00 /home/ems/EMS/bin/asp /home/ems/EMS/cfg/asp.conf
+ems       9894  9838  0 04:10 ?        00:00:00 /home/ems/EMS/bin/atp /home/ems/EMS/cfg/atp.conf
+ems       9926  9838  0 04:10 ?        00:00:00 /home/ems/EMS/bin/fdp /home/ems/EMS/cfg/fdp.conf
+ems       9911  9838  2 04:10 ?        00:00:00 /home/ems/EMS/bin/gip /home/ems/EMS/cfg/gip.conf
+ems       9917  9838  3 04:10 ?        00:00:00 /home/ems/EMS/bin/nip /home/ems/EMS/cfg/nip.conf
+ ============================================================= FOR CONFIGURATION 
+ ================================================================================
+BUSN_AMF12:/home/ems> 
