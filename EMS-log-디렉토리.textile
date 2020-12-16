@@ -1,0 +1,6 @@
+[root@BUSN_AMF01 BUSN_AMF01]# 
+[root@BUSN_AMF01 BUSN_AMF01]# pwd
+/localdisk/LOGS/BUSN_AMF01
+[root@BUSN_AMF01 BUSN_AMF01]# ls -l *cli*
+-rw-r--r-- 1 root root 2844622 Dec 16 16:26 show_logs-grep_cli-20201216.log
+[root@BUSN_AMF01 BUSN_AMF01]# 
